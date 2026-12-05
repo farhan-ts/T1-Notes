@@ -1,0 +1,3 @@
+fastapi[standard]==0.165.1
+supabase==2.34.1
+python-dotenv==1.2.4

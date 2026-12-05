@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My Notes</h1>
+
+  <!-- The form for adding or editing a note -->
+  <form id="note-form">
+    <input id="title" placeholder="Title" required>
+    <textarea id="content" placeholder="Write something..."></textarea>
+    <button type="submit" id="save-btn">Add note</button>
+    <button type="button" id="cancel-btn" hidden>Cancel</button>
+  </form>
+
+  <!-- Messages (errors, loading) show up here -->
+  <p id="message"></p>
+
+  <!-- The notes list gets filled in by app.js -->
+  <ul id="notes"></ul>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
